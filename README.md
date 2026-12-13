@@ -1,4 +1,4 @@
-Modulat importer for nmb files contained inside NVidia's demo Nalu, made by Google Gemini. Tested with Blender v.4.5.4 LTS. This importer can import meshes, bones, animations, and assign diffuse textures to meshes. It cannot translate yet the CG shaders FP30 or FP40 used by Nalu. If you import mermaid.all.nmb you won't get the facial animations. Feel free to upgrade the script yourself.  
+Modular importer for nmb files contained inside NVidia's demo Nalu, made by Google Gemini. Tested with Blender v.4.5.4 LTS. This importer can import meshes, bones, animations, and assign diffuse textures to meshes. It cannot translate yet the CG shaders FP30 or FP40 used by Nalu. If you import mermaid.all.nmb you won't get the facial animations. Feel free to upgrade the script yourself.  
 
 Complete Binary Specification of the NVIDIA .nmb Format (v2.0) by couresy of Google Gemini  
 The .nmb (NVIDIA Maya Binary / Scene Graph) format exists in two structural variants, identifiable by the first 16 bytes of the file header:  
